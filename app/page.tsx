@@ -22,7 +22,12 @@ export default function Home() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
             <h3 className="text-2xl font-special text-green-700 mb-4">
-              🎹 Piano
+              <a
+                href="/piano-lessons"
+                className="inline-block transition-transform duration-200 hover:scale-105"
+              >
+                🎹 Piano
+              </a>
             </h3>
             <p className="text-gray-700">
               From classical technique to jazz improvisation, learn to express
