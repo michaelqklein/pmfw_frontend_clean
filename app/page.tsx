@@ -23,7 +23,7 @@ export default function Home() {
           <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               <a
-                href="/piano-lessons"
+                href="/piano-teacher"
                 className="inline-block transition-transform duration-200 hover:scale-105"
               >
                 🎹 Piano
