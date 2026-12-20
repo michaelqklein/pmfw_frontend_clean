@@ -1,4 +1,4 @@
-'use client';
+  'use client';
 
 import React, { useState } from 'react';
 
@@ -53,7 +53,7 @@ export default function ContactForm() {
   };
 
   const inputClassName =
-    'w-full rounded-lg border-2 border-green-200 bg-yellow-50 px-4 py-3 text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400';
+    'w-full rounded-lg border-2 border-green-300 bg-[#fffaf0] px-4 py-3 text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-green-400';
 
   return (
     <form onSubmit={handleSubmit} className="max-w-2xl mx-auto space-y-4">

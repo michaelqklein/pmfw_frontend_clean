@@ -1,14 +1,23 @@
+import Image from "next/image";
+import { Kalam } from "next/font/google";
+
+// Handwritten font for my name in the page title.
+const handwritten = Kalam({ subsets: ["latin"], weight: "700" });
+
 export default function Home() {
   return (
     <div className="reactive-container">
       {/* Hero Section */}
       <div className="text-center mb-12">
         <h1 className="text-4xl md:text-6xl font-special text-green-600 mb-6">
-          A Creative
-          <br />
-          School of Music
+          <span
+            className={`${handwritten.className} block text-3xl md:text-5xl text-gray-800 dark:text-gray-100 mb-2 -rotate-2`}
+          >
+            Michael Q. Klein&apos;s
+          </span>
+          Creative School of Music
         </h1>
-        <p className="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto">
+        <p className="text-xl md:text-2xl text-gray-700 dark:text-gray-300 max-w-3xl mx-auto">
           Unlock your musical potential with personalized instruction that goes
           beyond traditional music education
         </p>
@@ -20,7 +29,7 @@ export default function Home() {
           What I Teach
         </h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               <a
                 href="/piano-teacher"
@@ -35,7 +44,7 @@ export default function Home() {
               understanding.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎤 Vocals
             </h3>
@@ -44,16 +53,16 @@ export default function Home() {
               and learning to connect emotionally with your music.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎸 Guitar
             </h3>
             <p className="text-gray-700">
-              Master acoustic and electric guitar with emphasis on creativity
-              and musical understanding.
+              Learn classical, acoustic and electric guitar with emphasis on
+              creativity and musical understanding.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               ✍️ Songwriting
             </h3>
@@ -62,7 +71,7 @@ export default function Home() {
               capture your personal experiences and emotions.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎼 Composing
             </h3>
@@ -71,7 +80,7 @@ export default function Home() {
               ideas and structure them into complete compositions.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎵 Music Theory
             </h3>
@@ -79,7 +88,55 @@ export default function Home() {
               Understand the language of music through practical application,
               helping you make informed creative decisions.
             </p>
+            <p className="text-gray-700 mt-3">
+              <a
+                href="/grade-5-theory"
+                className="text-green-700 font-bold underline hover:text-green-900"
+              >
+                ABRSM Grade 5 Theory →
+              </a>
+            </p>
           </div>
+        </div>
+      </div>
+
+      {/* Meet Your Teacher */}
+      <div className="mb-16">
+        <h2 className="text-3xl md:text-4xl font-special text-green-600 mb-8 text-center">
+          Meet Your Teacher
+        </h2>
+        <div className="flex flex-col md:flex-row gap-8 justify-center items-center">
+          <Image
+            src="/images/michael-piano.jpg"
+            alt="Michael Klein at the piano"
+            width={900}
+            height={1200}
+            className="w-full max-w-[400px] aspect-square object-cover object-[50%_60%] rounded-lg border-2 border-green-200"
+          />
+          <Image
+            src="/images/michael-singing.jpg"
+            alt="Michael Klein singing"
+            width={398}
+            height={398}
+            className="w-full max-w-[398px] aspect-square object-cover rounded-lg border-2 border-green-200"
+          />
+        </div>
+        <p className="text-xl text-green-600 text-center mt-6">
+          Hi, I&apos;m Michael. I look forward to making music with you!
+        </p>
+        <div className="flex flex-wrap justify-center gap-4 mt-4">
+          <a
+            href="/reviews"
+            className="inline-block bg-green-600 text-white px-6 py-3 rounded-lg font-bold text-lg hover:bg-green-500 transition-colors"
+          >
+            What people say about Michael&apos;s lessons →
+          </a>
+          <a
+            href="/about"
+            className="inline-block border-2 border-green-600 text-green-600 px-6 py-3 rounded-lg font-bold text-lg hover:bg-green-600 hover:text-white transition-colors"
+          >
+            What Michael says about Michael 😉 →
+          </a>
         </div>
       </div>
 
@@ -89,7 +146,7 @@ export default function Home() {
           Lesson Formats
         </h2>
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-green-50 p-8 rounded-lg border-2 border-green-300 text-center">
+          <div className="parchment p-8 rounded-xl border-[6px] border-green-600 text-center">
             <h3 className="text-3xl font-special text-green-700 mb-4">
               🏠 In-Person Lessons
             </h3>
@@ -105,7 +162,7 @@ export default function Home() {
               <li>• Personal connection and rapport</li>
             </ul>
           </div>
-          <div className="bg-green-50 p-8 rounded-lg border-2 border-green-300 text-center">
+          <div className="parchment p-8 rounded-xl border-[6px] border-green-600 text-center">
             <h3 className="text-3xl font-special text-green-700 mb-4">
               🌐 Online Lessons
             </h3>
@@ -130,32 +187,32 @@ export default function Home() {
           Investment in Your Musical Journey
         </h2>
         <div className="grid md:grid-cols-3 gap-8">
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200 text-center">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               30-Minute Lesson
             </h3>
-            <p className="text-4xl font-bold text-green-600 mb-2">£17</p>
-            <p className="text-xs text-gray-500 mb-2">($21.6 / €19.8)</p>
+            <p className="text-4xl font-bold text-green-600 mb-2">£18</p>
+            <p className="text-xs text-gray-500 mb-2">($22.9 / €21.0)</p>
             <p className="text-gray-700 mb-4">
               Ideal for children or regular lessons on a lower budget
             </p>
           </div>
-          <div className="bg-green-50 p-6 rounded-lg border-2 border-green-300 text-center transform scale-105">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center transform scale-105">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               45-Minute Lesson
             </h3>
-            <p className="text-4xl font-bold text-green-600 mb-2">£24.50</p>
-            <p className="text-xs text-gray-500 mb-2">($31.2 / €28.6)</p>
+            <p className="text-4xl font-bold text-green-600 mb-2">£26</p>
+            <p className="text-xs text-gray-500 mb-2">($33.1 / €30.3)</p>
             <p className="text-gray-700 mb-4">
               Most popular option for comprehensive learning
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200 text-center">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               1-Hour Lesson
             </h3>
-            <p className="text-4xl font-bold text-green-600 mb-2">£32</p>
-            <p className="text-xs text-gray-500 mb-2">($40.7 / €37.3)</p>
+            <p className="text-4xl font-bold text-green-600 mb-2">£34</p>
+            <p className="text-xs text-gray-500 mb-2">($43.3 / €39.6)</p>
             <p className="text-gray-700 mb-4">
               Intensive sessions for serious students. Recommended for singing
               lessons.
@@ -165,7 +222,7 @@ export default function Home() {
       </div>
 
       {/* Teaching Philosophy */}
-      <div className="mb-16 bg-gradient-to-r from-green-50 to-yellow-50 p-8 rounded-lg border-2 border-green-200">
+      <div className="parchment mb-16 p-8 rounded-xl border-[6px] border-green-600">
         <h2 className="text-3xl md:text-4xl font-special text-green-600 mb-6 text-center">
           My Teaching Philosophy
         </h2>
@@ -191,24 +248,23 @@ export default function Home() {
       {/* Call to Action */}
       <div className="text-center bg-green-600 text-white p-8 rounded-lg">
         <h2 className="text-3xl md:text-4xl font-special mb-4">
-          Ready to Start Your Musical Journey?
+          Any questions? Or ready to book?
         </h2>
         <p className="text-xl mb-6">
-          Contact me to schedule your first lesson or learn more about my
-          teaching approach
+          Have a look at the FAQ, or get in touch and I&apos;ll get back to you.
         </p>
-        <div className="space-x-4">
-          <a
-            href="/contact"
-            className="inline-block bg-yellow-400 text-green-800 px-8 py-3 rounded-lg font-bold text-lg hover:bg-yellow-300 transition-colors"
-          >
-            Get Started
-          </a>
+        <div className="flex flex-col-reverse sm:flex-row items-center justify-center gap-4">
           <a
             href="/lessons/faq"
             className="inline-block bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-white hover:text-green-600 transition-colors"
           >
-            Learn More
+            FAQ
+          </a>
+          <a
+            href="/contact"
+            className="inline-block bg-yellow-400 text-green-800 px-8 py-3 rounded-lg font-bold text-lg hover:bg-yellow-300 transition-colors"
+          >
+            Book a lesson
           </a>
         </div>
       </div>

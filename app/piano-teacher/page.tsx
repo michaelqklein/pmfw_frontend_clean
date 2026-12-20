@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Piano Lessons in Plymouth & Online | A Creative School of Music",
+  description:
+    "Creative piano lessons for all ages from 4 to 100 and all levels, online or in Plymouth, with Michael Q. Klein.",
+};
+
 export default function PianoLessonsPage() {
   return (
     <div className="reactive-container">
@@ -5,7 +13,7 @@ export default function PianoLessonsPage() {
         <h1 className="text-4xl md:text-6xl font-special text-green-600 mb-6">
           Piano Lessons
         </h1>
-        <p className="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto">
+        <p className="text-xl md:text-2xl text-gray-700 dark:text-gray-300 max-w-3xl mx-auto">
           Master the piano with a creative approach that goes beyond traditional
           sheet music reading
         </p>
@@ -17,7 +25,7 @@ export default function PianoLessonsPage() {
           Why Learn Piano?
         </h2>
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎹 Foundation for All Music
             </h3>
@@ -27,7 +35,7 @@ export default function PianoLessonsPage() {
               musical journey.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎵 Visual Learning
             </h3>
@@ -37,7 +45,7 @@ export default function PianoLessonsPage() {
               that's impossible on other instruments.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎼 Versatility
             </h3>
@@ -46,7 +54,7 @@ export default function PianoLessonsPage() {
               musical style. It's both a solo and accompaniment instrument.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎯 Creative Expression
             </h3>
@@ -63,7 +71,7 @@ export default function PianoLessonsPage() {
         <h2 className="text-3xl md:text-4xl font-special text-green-600 mb-8 text-center">
           My Teaching Approach
         </h2>
-        <div className="bg-gradient-to-r from-green-50 to-yellow-50 p-8 rounded-lg border-2 border-green-200">
+        <div className="parchment p-8 rounded-xl border-[6px] border-green-600">
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-700 mb-6">
               I believe piano education should be about more than just reading
@@ -92,7 +100,7 @@ export default function PianoLessonsPage() {
           What We'll Cover in Piano Lessons
         </h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎯 Technique
             </h3>
@@ -101,7 +109,7 @@ export default function PianoLessonsPage() {
               patterns for smooth, expressive playing
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎵 Reading Music
             </h3>
@@ -110,7 +118,7 @@ export default function PianoLessonsPage() {
               of understanding what you're playing
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎼 Playing by Ear
             </h3>
@@ -119,7 +127,7 @@ export default function PianoLessonsPage() {
               without needing sheet music
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎹 Chord Progressions
             </h3>
@@ -128,7 +136,7 @@ export default function PianoLessonsPage() {
               others with rich harmonies
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎶 Improvisation
             </h3>
@@ -137,7 +145,7 @@ export default function PianoLessonsPage() {
               vocabulary and creative confidence
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-xl font-special text-green-700 mb-3">
               🎤 Performance Skills
             </h3>
@@ -155,7 +163,7 @@ export default function PianoLessonsPage() {
           All Skill Levels Welcome
         </h2>
         <div className="grid md:grid-cols-3 gap-8">
-          <div className="bg-green-50 p-6 rounded-lg border-2 border-green-300 text-center">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎯 Beginner
             </h3>
@@ -170,7 +178,7 @@ export default function PianoLessonsPage() {
               <li>• Music reading fundamentals</li>
             </ul>
           </div>
-          <div className="bg-green-50 p-6 rounded-lg border-2 border-green-300 text-center transform scale-105">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center transform scale-105">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎵 Intermediate
             </h3>
@@ -185,7 +193,7 @@ export default function PianoLessonsPage() {
               <li>• Music theory application</li>
             </ul>
           </div>
-          <div className="bg-green-50 p-6 rounded-lg border-2 border-green-300 text-center">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600 text-center">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎼 Advanced
             </h3>
@@ -209,7 +217,7 @@ export default function PianoLessonsPage() {
           Musical Styles We'll Explore
         </h2>
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎼 Classical
             </h3>
@@ -218,14 +226,14 @@ export default function PianoLessonsPage() {
               musical interpretation through the great composers.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">🎵 Jazz</h3>
             <p className="text-gray-700">
               Learn jazz harmony, improvisation, and the rhythmic feel that
               makes jazz so compelling and expressive.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎸 Pop & Contemporary
             </h3>
@@ -234,7 +242,7 @@ export default function PianoLessonsPage() {
               love and create your own contemporary pieces.
             </p>
           </div>
-          <div className="bg-yellow-50 p-6 rounded-lg border-2 border-green-200">
+          <div className="parchment p-6 rounded-xl border-4 border-green-600">
             <h3 className="text-2xl font-special text-green-700 mb-4">
               🎹 Blues & Gospel
             </h3>
